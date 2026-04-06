@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+mlb-model/venv/
+mlb_model.db
+mlb-model/mlb_model.db
+mlb-model/data/raw/
+mlb-model/data/processed/
+mlb-model/data/odds/
+mlb-model/models/*.pkl
+.env
+

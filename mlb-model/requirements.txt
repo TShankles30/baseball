@@ -1,0 +1,13 @@
+pybaseball
+pandas
+numpy
+scikit-learn
+xgboost
+scipy
+requests
+flask
+flask-cors
+sqlalchemy
+python-dotenv
+statsmodels
+joblib
