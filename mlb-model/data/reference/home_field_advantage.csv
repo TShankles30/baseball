@@ -1,0 +1,31 @@
+team_abbr,hfa_runs_per_game,hfa_win_pct_boost,sample_size,notes
+ARI,0.12,0.022,3000,Chase Field retractable roof
+ATL,0.18,0.030,3000,Truist Park strong home support
+BAL,0.14,0.025,3000,Camden Yards
+BOS,0.20,0.033,3000,Fenway Park historic advantage
+CHC,0.16,0.027,3000,Wrigley Field
+CWS,0.10,0.018,3000,Guaranteed Rate Field
+CIN,0.12,0.022,3000,Great American Ball Park
+CLE,0.15,0.026,3000,Progressive Field
+COL,0.35,0.055,3000,Coors Field extreme altitude effect
+DET,0.11,0.020,3000,Comerica Park
+HOU,0.18,0.030,3000,Minute Maid Park
+KC,0.11,0.020,3000,Kauffman Stadium
+LAA,0.13,0.023,3000,Angel Stadium
+LAD,0.17,0.029,3000,Dodger Stadium
+MIA,0.09,0.016,3000,LoanDepot Park domed
+MIL,0.14,0.025,3000,American Family Field
+MIN,0.13,0.023,3000,Target Field
+NYM,0.14,0.025,3000,Citi Field
+NYY,0.16,0.028,3000,Yankee Stadium
+OAK,0.11,0.020,3000,Sutter Health Park (Sacramento)
+PHI,0.16,0.027,3000,Citizens Bank Park
+PIT,0.13,0.023,3000,PNC Park
+SD,0.12,0.022,3000,Petco Park
+SF,0.12,0.021,3000,Oracle Park marine layer effect
+SEA,0.13,0.023,3000,T-Mobile Park
+STL,0.17,0.029,3000,Busch Stadium
+TB,0.10,0.018,3000,Tropicana Field
+TEX,0.14,0.025,3000,Globe Life Field retractable
+TOR,0.14,0.025,3000,Rogers Centre domed
+WSH,0.12,0.022,3000,Nationals Park

@@ -1,0 +1,16 @@
+ump_name,ump_id,career_games,run_environment_factor,k_rate_boost,over_hit_rate,career_over_pct,notes
+Angel Hernandez,0,2000,1.02,0.01,0.52,0.52,Historically inconsistent strike zone
+CB Bucknor,1,2100,1.01,0.00,0.51,0.51,
+Joe West,2,5000,1.00,0.00,0.50,0.50,Retired - reference only
+Hunter Wendelstedt,3,1800,1.03,0.02,0.53,0.53,Tight zone on corners
+Dan Iassogna,4,1600,0.98,-0.01,0.49,0.49,Large strike zone
+Phil Cuzzi,5,2200,1.01,0.01,0.51,0.51,
+Laz Diaz,6,2000,1.00,0.00,0.50,0.50,
+Alfonso Marquez,7,1500,0.99,0.00,0.50,0.50,
+Mike Everitt,8,1400,1.01,0.01,0.51,0.51,
+Jeff Nelson,9,1600,0.98,-0.01,0.49,0.49,
+Adrian Johnson,10,1300,1.02,0.01,0.52,0.52,
+Bruce Dreckman,11,1200,1.00,0.00,0.50,0.50,
+Jim Reynolds,12,1700,1.01,0.01,0.51,0.51,
+Mark Carlson,13,1800,0.99,0.00,0.50,0.50,
+Bill Miller,14,1900,1.00,0.00,0.50,0.50,

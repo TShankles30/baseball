@@ -1,0 +1,4 @@
+catcher_id,catcher_name,team,framing_runs_per_100_pitches,framing_runs_per_game,sample_pitches,season
+# This file is populated from Statcast data via fetch_catcher_framing.py
+# Format when populated:
+# 663728,Jose Trevino,NYY,0.25,0.15,8000,2024

@@ -1,0 +1,11 @@
+book_name,clv_rank,is_sharp,is_offshore,is_regulated_us,typical_line_open_hours_before,withdrawal_limit_weekly_usd,notes
+pinnacle,1,True,True,False,72,,Sharpest market in world. No account limits for winners. Gold standard CLV benchmark.
+circa,2,True,False,True,72,,Nevada only. Extremely sharp. No limits on sharp bettors.
+westgate,3,True,False,True,48,,Nevada. Sharp market. SuperContest host.
+betonline,4,True,True,False,48,2000,Offshore. Reasonably sharp. Accepts US players.
+bookmaker,5,True,True,False,36,2000,Offshore. Reasonable. Long operating history.
+draftkings,6,False,False,True,24,,Regulated US. Soft but liquid. Will limit consistent winners.
+fanduel,7,False,False,True,24,,Regulated US. Soft but liquid. Will limit consistent winners.
+betmgm,8,False,False,True,24,,Regulated US. Decent limits early then restricts winners.
+caesars,9,False,False,True,18,,Regulated US. Soft. Restricts winners aggressively.
+bovada,10,False,True,False,12,3000,Offshore. Softest market. Last resort for CLV. Limits winners.

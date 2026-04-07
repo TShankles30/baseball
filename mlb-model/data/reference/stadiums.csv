@@ -1,0 +1,31 @@
+team_abbr,venue_name,city,state,lat,lon,capacity,roof_type,surface_type,park_run_factor,park_hr_factor,park_hits_factor,is_hitters_park,is_pitchers_park,is_coors,outfield_orientation_deg
+ARI,Chase Field,Phoenix,AZ,33.4453,-112.0668,48519,retractable,grass,1.04,1.06,1.02,1,0,0,180
+ATL,Truist Park,Atlanta,GA,33.8908,-84.4678,41048,open,grass,1.03,1.05,1.02,1,0,0,195
+BAL,Camden Yards,Baltimore,MD,39.2838,-76.6218,45971,open,grass,1.05,1.08,1.03,1,0,0,202
+BOS,Fenway Park,Boston,MA,42.3467,-71.0972,37731,open,grass,1.04,1.02,1.05,1,0,0,200
+CHC,Wrigley Field,Chicago,IL,41.9484,-87.6553,41649,open,grass,1.03,1.04,1.02,0,0,0,180
+CWS,Guaranteed Rate Field,Chicago,IL,41.8300,-87.6338,40615,open,grass,1.01,1.03,1.01,0,0,0,185
+CIN,Great American Ball Park,Cincinnati,OH,39.0979,-84.5080,42319,open,grass,1.07,1.10,1.04,1,0,0,198
+CLE,Progressive Field,Cleveland,OH,41.4962,-81.6852,34788,open,grass,0.98,0.97,0.99,0,1,0,178
+COL,Coors Field,Denver,CO,39.7560,-104.9942,50398,open,grass,1.35,1.40,1.15,1,0,1,210
+DET,Comerica Park,Detroit,MI,42.3390,-83.0485,41297,open,grass,0.96,0.92,0.98,0,1,0,175
+HOU,Minute Maid Park,Houston,TX,29.7573,-95.3555,41168,retractable,grass,0.99,1.01,0.99,0,0,0,190
+KC,Kauffman Stadium,Kansas City,MO,39.0517,-94.4803,37903,open,grass,0.97,0.94,0.99,0,1,0,180
+LAA,Angel Stadium,Anaheim,CA,33.8003,-117.8827,43250,open,grass,0.98,0.98,0.99,0,0,0,195
+LAD,Dodger Stadium,Los Angeles,CA,34.0739,-118.2400,56000,open,grass,0.96,0.95,0.98,0,1,0,215
+MIA,LoanDepot Park,Miami,FL,25.7781,-80.2197,36742,domed,grass,0.97,0.97,0.99,0,1,0,180
+MIL,American Family Field,Milwaukee,WI,43.0280,-87.9712,41900,retractable,grass,1.02,1.04,1.01,0,0,0,185
+MIN,Target Field,Minneapolis,MN,44.9817,-93.2778,38544,open,grass,1.00,1.01,1.00,0,0,0,182
+NYM,Citi Field,Queens,NY,40.7571,-73.8458,41922,open,grass,0.97,0.96,0.98,0,1,0,195
+NYY,Yankee Stadium,Bronx,NY,40.8296,-73.9262,54251,open,grass,1.06,1.08,1.03,1,0,0,205
+OAK,Sutter Health Park,Sacramento,CA,38.5732,-121.5081,14014,open,grass,0.99,0.99,0.99,0,0,0,180
+PHI,Citizens Bank Park,Philadelphia,PA,39.9057,-75.1665,42792,open,grass,1.08,1.10,1.04,1,0,0,200
+PIT,PNC Park,Pittsburgh,PA,40.4469,-80.0057,38362,open,grass,0.98,0.98,0.99,0,1,0,210
+SD,Petco Park,San Diego,CA,32.7073,-117.1567,42445,open,grass,0.94,0.91,0.97,0,1,0,195
+SF,Oracle Park,San Francisco,CA,37.7786,-122.3893,41915,open,grass,0.92,0.89,0.96,0,1,0,220
+SEA,T-Mobile Park,Seattle,WA,47.5914,-122.3325,47929,retractable,grass,0.95,0.93,0.97,0,1,0,195
+STL,Busch Stadium,St. Louis,MO,38.6226,-90.1928,44494,open,grass,0.99,0.99,0.99,0,0,0,188
+TB,Tropicana Field,St. Petersburg,FL,27.7683,-82.6534,25000,domed,turf,0.97,0.95,0.99,0,1,0,180
+TEX,Globe Life Field,Arlington,TX,32.7507,-97.0822,40518,retractable,grass,1.03,1.05,1.02,1,0,0,185
+TOR,Rogers Centre,Toronto,ON,43.6414,-79.3894,49286,domed,turf,1.02,1.04,1.01,0,0,0,180
+WSH,Nationals Park,Washington,DC,38.8730,-77.0074,41339,open,grass,1.01,1.02,1.01,0,0,0,192

@@ -1,0 +1,31 @@
+team_abbr,full_name,mlb_id,league,division,city
+ARI,Arizona Diamondbacks,109,NL,NL West,Phoenix
+ATL,Atlanta Braves,144,NL,NL East,Atlanta
+BAL,Baltimore Orioles,110,AL,AL East,Baltimore
+BOS,Boston Red Sox,111,AL,AL East,Boston
+CHC,Chicago Cubs,112,NL,NL Central,Chicago
+CWS,Chicago White Sox,145,AL,AL Central,Chicago
+CIN,Cincinnati Reds,113,NL,NL Central,Cincinnati
+CLE,Cleveland Guardians,114,AL,AL Central,Cleveland
+COL,Colorado Rockies,115,NL,NL West,Denver
+DET,Detroit Tigers,116,AL,AL Central,Detroit
+HOU,Houston Astros,117,AL,AL West,Houston
+KC,Kansas City Royals,118,AL,AL Central,Kansas City
+LAA,Los Angeles Angels,108,AL,AL West,Anaheim
+LAD,Los Angeles Dodgers,119,NL,NL West,Los Angeles
+MIA,Miami Marlins,146,NL,NL East,Miami
+MIL,Milwaukee Brewers,158,NL,NL Central,Milwaukee
+MIN,Minnesota Twins,142,AL,AL Central,Minneapolis
+NYM,New York Mets,121,NL,NL East,New York
+NYY,New York Yankees,147,AL,AL East,New York
+OAK,Oakland Athletics,133,AL,AL West,Sacramento
+PHI,Philadelphia Phillies,143,NL,NL East,Philadelphia
+PIT,Pittsburgh Pirates,134,NL,NL Central,Pittsburgh
+SD,San Diego Padres,135,NL,NL West,San Diego
+SF,San Francisco Giants,137,NL,NL West,San Francisco
+SEA,Seattle Mariners,136,AL,AL West,Seattle
+STL,St. Louis Cardinals,138,NL,NL Central,St. Louis
+TB,Tampa Bay Rays,139,AL,AL East,St. Petersburg
+TEX,Texas Rangers,140,AL,AL West,Arlington
+TOR,Toronto Blue Jays,141,AL,AL East,Toronto
+WSH,Washington Nationals,120,NL,NL East,Washington
