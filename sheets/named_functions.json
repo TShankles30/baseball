@@ -1,0 +1,59 @@
+{
+  "_comment": "Add these via Data > Named functions > Add new function in Google Sheets. The 'formula' field is pasted verbatim into the formula box; 'args' lists the named argument identifiers shown in the UI.",
+  "functions": [
+    {
+      "name": "AMERICAN_TO_PROB",
+      "description": "Convert American odds to implied probability (includes vig).",
+      "args": ["odds"],
+      "formula": "=IF(odds>=0, 100/(odds+100), -odds/(-odds+100))"
+    },
+    {
+      "name": "PROB_TO_AMERICAN",
+      "description": "Convert a true probability to American odds.",
+      "args": ["p"],
+      "formula": "=IF(p>=0.5, ROUND(-100*p/(1-p),0), ROUND(100*(1-p)/p,0))"
+    },
+    {
+      "name": "DEVIG_OVER",
+      "description": "Strip vig from a 2-way market — fair probability of the over.",
+      "args": ["pOver", "pUnder"],
+      "formula": "=pOver/(pOver+pUnder)"
+    },
+    {
+      "name": "DEVIG_UNDER",
+      "description": "Strip vig from a 2-way market — fair probability of the under.",
+      "args": ["pOver", "pUnder"],
+      "formula": "=pUnder/(pOver+pUnder)"
+    },
+    {
+      "name": "EV_PER_100",
+      "description": "Expected value per $100 stake at American odds given true probability p.",
+      "args": ["odds", "p"],
+      "formula": "=p*IF(odds>=0, odds, 10000/-odds) - (1-p)*100"
+    },
+    {
+      "name": "KELLY_FRAC",
+      "description": "Kelly fraction capped at cap (use 0.25 for quarter-Kelly).",
+      "args": ["p", "odds", "cap"],
+      "formula": "=LET(b, IF(odds>=0, odds, 10000/-odds)/100, MAX(0, MIN(cap, (p*b-(1-p))/b)))"
+    },
+    {
+      "name": "POISSON_OVER",
+      "description": "P(X > line) for Poisson(lambda). For .5 lines this is exact; for whole lines push mass is ignored.",
+      "args": ["lambda", "line"],
+      "formula": "=IF(line=INT(line), 1-POISSON.DIST(line, lambda, TRUE), 1-POISSON.DIST(FLOOR(line), lambda, TRUE))"
+    },
+    {
+      "name": "NORMAL_OVER",
+      "description": "P(X > line) for Normal(mu, sigma). Used for season-total projections.",
+      "args": ["mu", "sigma", "line"],
+      "formula": "=1-NORM.DIST(line, mu, sigma, TRUE)"
+    },
+    {
+      "name": "EDGE_COLOR",
+      "description": "Label for conditional formatting rules (GREEN / AMBER / GRAY / RED).",
+      "args": ["edge", "threshold"],
+      "formula": "=IFS(edge>=threshold, \"GREEN\", edge>=0.01, \"AMBER\", edge>=-0.01, \"GRAY\", TRUE, \"RED\")"
+    }
+  ]
+}
